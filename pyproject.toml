@@ -1,0 +1,14 @@
+[project]
+name = "excel_data_tool"
+version = "0.2.5"
+description = "A CrewAI tool for querying Excel files with SQL via DuckDB"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.13.0",
+    "duckdb>=1.5.2",
+    "requests>=2.32.0",
+]
+
+[tool.crewai]
+type = "tool"
